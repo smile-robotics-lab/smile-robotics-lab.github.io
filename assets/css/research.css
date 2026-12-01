@@ -157,11 +157,13 @@
 .research-section .publication-resources a { color: var(--muted); font-size: 11px; text-decoration: none; }
 .research-section .publication-resources a:hover { color: var(--accent); text-decoration: underline; }
 .research-section .publication-resources .fa { margin-left: 4px; font-size: 10px; }
-.research-section .related-research { display: flex; justify-content: space-between; align-items: center; gap: 15px 28px; padding: 23px 0px 30px; }
+.research-section .related-research { padding: 23px 0px 30px; }
+.research-section .related-research-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 15px 28px; }
+.research-section .related-research .selected-papers { margin-top: 12px; }
 .research-section .related-research h2 { margin: 0px; }
 .research-section .related-research p { margin: 4px 0px 0px; color: var(--muted); font-size: 12px; }
-.research-section .related-research > a { flex-shrink: 0; color: var(--muted); font-size: 11px; text-decoration: none; }
-.research-section .related-research > a:hover { color: var(--accent); }
+.research-section .related-research-heading > a { flex-shrink: 0; color: var(--muted); font-size: 11px; text-decoration: none; }
+.research-section .related-research-heading > a:hover { color: var(--accent); }
 .research-section .related-research .fa { margin-left: 5px; }
 .research-section .publication-catalog { padding-top: 34px; padding-bottom: 70px; }
 .research-section .catalog-back { display: inline-block; margin-bottom: 22px; color: var(--muted); font-size: 12px; text-decoration: none; }
@@ -169,7 +171,7 @@
 .research-section .catalog-area > .publications > h3 { color: var(--muted); font-size: 12px; font-weight: 500; }
 .research-section .dialog-body > .publications:first-child { margin-top: 0px; }
 @media (max-width: 520px) {
-.research-section .related-research { align-items: start; flex-direction: column; gap: 12px; }
+.research-section .related-research-heading { align-items: start; flex-direction: column; gap: 12px; }
 .research-section .publication-resources { gap: 6px 16px; }
 }
 @media (min-width: 1100px) {

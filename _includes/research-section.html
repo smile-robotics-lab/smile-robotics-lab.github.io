@@ -245,10 +245,26 @@
 
 
 <aside class="related-research" id="other-research" aria-labelledby="related-research-title">
+  <div class="related-research-heading">
   <div class="area-heading">
 <span class="number">06</span><h3 id="related-research-title">Other Research</h3>
 </div>
   <a href="{{ site.baseurl }}/research/publications/#related" data-publications="related">View publications <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <ul class="selected-papers">
+    {% assign other_paper_ids = 'codecgauge2026,Ferland2018AssistiveAF' | split: ',' %}
+    {% for paper_id in other_paper_ids %}
+    {% assign paper = site.data.research.papers[paper_id] %}
+    <li data-paper-id="{{ paper_id }}">
+      {% if paper.url %}
+      <a href="{{ paper.url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }} <i class="fa fa-external-link" aria-hidden="true"></i></a>
+      {% else %}
+      <div class="selected-paper-title">{{ paper.title | escape }}</div>
+      {% endif %}
+      <span>{{ paper.meta | escape }}</span>
+    </li>
+    {% endfor %}
+  </ul>
 </aside>
 <dialog class="research-dialog" aria-labelledby="dialog-title">
     <header class="dialog-header"><h2 id="dialog-title"></h2>
