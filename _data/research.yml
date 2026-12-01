@@ -44,6 +44,7 @@ areas:
   groups:
   - title: World Models & Policy Learning
     papers:
+    - rekap2026
     - flowmo2026
   - title: Motion Planning
     papers:
@@ -281,6 +282,19 @@ papers:
       icon: fa-quote-right
       url: "/assets/documents/bib/asciiart2026.bib"
       local: true
+  rekap2026:
+    title: 'ReKAP: Residual Koopman Adaptation of Pretrained World Models'
+    authors:
+    - Yinhong Qin
+    - Sriram S. K. S. Narayanan
+    - Umesh Vaidya
+    - Luyang Zhao
+    meta: Under review, 2026
+    resources:
+    - label: BibTeX
+      icon: fa-quote-right
+      url: "/assets/documents/bib/rekap2026.bib"
+      local: true
   flowmo2026:
     title: 'FlowMo-WM: A World Model with Object Momentum and Hidden Ambient Drift'
     url: https://arxiv.org/abs/2606.13817
@@ -393,8 +407,14 @@ papers:
       local: true
   codecgauge2026:
     title: 'Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches'
+    authors:
+    - Yitao Jiang
+    - Yaoqing Yang
+    - Luyang Zhao
+    - Muhao Chen
+    - Devin Balkcom
     url: https://arxiv.org/abs/2607.20538
-    meta: Preprint / Under review, 2026
+    meta: AAAI 2027 (accepted)
     resources:
     - label: PDF
       icon: fa-file-pdf-o

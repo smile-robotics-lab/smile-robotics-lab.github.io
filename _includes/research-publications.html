@@ -13,6 +13,9 @@
           {% else %}
           <span class="paper-title">{{ paper.title | escape }}</span>
           {% endif %}
+          {% if paper.authors %}
+          <span class="paper-authors">{{ paper.authors | join: ', ' | escape }}</span>
+          {% endif %}
           <span class="paper-meta">{{ paper.meta | escape }}</span>
           <div class="publication-resources">
             {% for resource in paper.resources %}
