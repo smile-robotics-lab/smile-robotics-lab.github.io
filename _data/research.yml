@@ -2,6 +2,23 @@
 areas:
 - id: physical
   title: Human-Driven Physical Robot Design
+  videos:
+  - paper: zhaosci
+    title: Tensegrity-Blocks
+    poster: /assets/img/research/videos/tensegrity-blocks.jpg
+    caption: Shape-changing blocks and self-assembled robotic structures.
+  - paper: starblocks
+    title: StarBlocks
+    poster: /assets/img/research/videos/starblocks.jpg
+    caption: Soft actuated blocks forming deformable, load-bearing lattices.
+  - paper: '9738480'
+    title: Soft Lattice Modules
+    poster: /assets/img/research/videos/soft-lattice-modules.jpg
+    caption: Independent locomotion and collective manipulation with soft lattice modules.
+  - paper: softsnap
+    title: SoftSnap
+    poster: /assets/img/research/videos/softsnap.jpg
+    caption: Snap-together soft modules for rapid robot prototyping.
   groups:
   - title: Robot Platforms & Actuation
     papers:
@@ -18,6 +35,15 @@ areas:
     - wu2026softroboticsworkshops
 - id: computational
   title: Computational Design & Optimization
+  videos:
+  - paper: wang2026biologicalcurves
+    title: From Biological Curves to Soft Modular Robots
+    poster: /assets/img/research/videos/biological-curves.jpg
+    caption: Biological targets, computed designs, and physical SoftSnap robots.
+  - paper: dolphin
+    title: Tensegrity Dolphin
+    poster: /assets/img/research/videos/dolphin.jpg
+    caption: Untethered aquatic locomotion with a flexible tensegrity body.
   groups:
   - title: Inverse Design, Modeling & Prototyping
     papers:
@@ -32,6 +58,11 @@ areas:
     - learning
 - id: assembly
   title: Robotic Manipulation & Assembly
+  videos:
+  - paper: zhaosci
+    title: Tensegrity-Blocks
+    poster: /assets/img/research/videos/tensegrity-blocks.jpg
+    caption: Self-assembly and aerial construction; shelter fabric placed by hand.
   groups:
   - title: Language-Conditioned Manipulation
     papers:
@@ -41,6 +72,12 @@ areas:
     - zhaosci
 - id: planning
   title: Robot Learning, Planning & Autonomy
+  videos:
+  - paper: llmswarm
+    title: LLM Swarm Robotics
+    poster: /assets/img/research/videos/llm-swarm.jpg
+    source: /assets/videos/research/llm-swarm-teaser.mp4
+    caption: Experiment excerpt from the multi-robot social interaction study.
   groups:
   - title: World Models & Policy Learning
     papers:

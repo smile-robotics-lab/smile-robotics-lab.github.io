@@ -1,0 +1,25 @@
+<section class="research-videos" aria-label="Project videos">
+  <h3>Project videos</h3>
+  <div class="research-video-grid">
+    {% for video in include.area.videos %}
+    {% assign paper = site.data.research.papers[video.paper] %}
+    {% assign resource = paper.resources | where: 'label', 'Video' | first %}
+    <article class="research-video" data-video-paper-id="{{ video.paper }}">
+      <div class="video-media">
+        <button type="button" class="video-launch" data-video-title="{{ video.title | escape }}" data-video-provider="{% if video.source %}file{% else %}youtube{% endif %}" data-video-url="{% if video.source %}{{ site.baseurl }}{{ video.source }}{% else %}{{ resource.url | escape }}{% endif %}" aria-label="Play {{ video.title | escape }} video" title="Play {{ video.title | escape }} video">
+          <img src="{{ site.baseurl }}{{ video.poster }}" alt="{{ video.title | escape }} video preview" loading="lazy" width="1280" height="720">
+          <span class="video-play" aria-hidden="true"><i class="fa fa-play"></i></span>
+        </button>
+      </div>
+      <div class="video-meta">
+        <h4>{{ video.title | escape }}</h4>
+        <p>{{ video.caption | escape }}</p>
+        <div class="video-links">
+          <span>{{ paper.meta | escape }}</span>
+          <a href="{{ resource.url | escape }}" target="_blank" rel="noopener">{% if video.source %}Full video{% else %}YouTube{% endif %} <i class="fa fa-external-link" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
