@@ -284,13 +284,18 @@ papers:
       local: true
   rekap2026:
     title: 'ReKAP: Residual Koopman Adaptation of Pretrained World Models'
+    url: https://arxiv.org/abs/2612.00711
     authors:
     - Yinhong Qin
     - Sriram S. K. S. Narayanan
     - Umesh Vaidya
     - Luyang Zhao
-    meta: Under review, 2026
+    meta: Preprint / Under review, 2026
     resources:
+    - label: PDF
+      icon: fa-file-pdf-o
+      url: https://arxiv.org/pdf/2612.00711
+      local: false
     - label: BibTeX
       icon: fa-quote-right
       url: "/assets/documents/bib/rekap2026.bib"
