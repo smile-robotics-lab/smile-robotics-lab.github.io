@@ -13,6 +13,13 @@
   function openDialog(heading, ...content) {
     title.textContent = heading;
     body.replaceChildren(...content);
+    body.querySelectorAll('.detail-figure, .method-detail, .project-detail-visual').forEach(visual => {
+      visual.classList.add('detail-dismiss');
+      visual.setAttribute('role', 'button');
+      visual.setAttribute('tabindex', '0');
+      visual.setAttribute('aria-label', `Close ${heading} preview`);
+      visual.setAttribute('title', 'Close preview');
+    });
     dialog.showModal();
     dialog.scrollTop = 0;
   }
@@ -57,10 +64,15 @@
   });
 
   dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => {
-    const bounds = dialog.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) {
+  dialog.addEventListener('keydown', event => {
+    if (event.target.matches('.detail-dismiss') && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
       dialog.close();
     }
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target.closest('a, button, input, select, textarea, label, summary, [contenteditable], .publication-list li, .project-meta')) return;
+    if (!window.getSelection().isCollapsed) return;
+    dialog.close();
   });
 })();
