@@ -3,10 +3,6 @@ areas:
 - id: physical
   title: Human-Driven Physical Robot Design
   videos:
-  - paper: song2026woodpecker
-    title: Woodpecker-Inspired Pneumatic Muscle
-    poster: https://i.ytimg.com/vi/_fN9Hy3aAYE/maxresdefault.jpg
-    caption: Pneumatic muscles bend a robotic leg and roll a tensegrity robot.
   - paper: zhaosci
     title: Tensegrity-Blocks
     poster: /assets/img/research/videos/tensegrity-blocks.jpg
@@ -15,14 +11,18 @@ areas:
     title: StarBlocks
     poster: /assets/img/research/videos/starblocks.jpg
     caption: Soft actuated blocks forming deformable, load-bearing lattices.
-  - paper: '9738480'
-    title: Soft Lattice Modules
-    poster: /assets/img/research/videos/soft-lattice-modules.jpg
-    caption: Independent locomotion and collective manipulation with soft lattice modules.
   - paper: softsnap
     title: SoftSnap
     poster: /assets/img/research/videos/softsnap.jpg
     caption: Snap-together soft modules for rapid robot prototyping.
+  - paper: song2026woodpecker
+    title: Woodpecker-Inspired Pneumatic Muscle
+    poster: https://i.ytimg.com/vi/_fN9Hy3aAYE/maxresdefault.jpg
+    caption: Pneumatic muscles bend a robotic leg and roll a tensegrity robot.
+  - paper: '9738480'
+    title: Soft Lattice Modules
+    poster: /assets/img/research/videos/soft-lattice-modules.jpg
+    caption: Independent locomotion and collective manipulation with soft lattice modules.
   groups:
   - title: Robot Platforms & Actuation
     papers:
