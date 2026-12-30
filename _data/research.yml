@@ -17,7 +17,7 @@ areas:
     caption: Snap-together soft modules for rapid robot prototyping.
   - paper: song2026woodpecker
     title: Woodpecker-Inspired Pneumatic Muscle
-    poster: https://i.ytimg.com/vi/_fN9Hy3aAYE/maxresdefault.jpg
+    poster: https://i.ytimg.com/vi/4kxfvKxwszQ/maxresdefault.jpg
     caption: Pneumatic muscles bend a robotic leg and roll a tensegrity robot.
   - paper: '9738480'
     title: Soft Lattice Modules
@@ -232,7 +232,7 @@ papers:
     resources:
     - label: Video
       icon: fa-play-circle-o
-      url: https://www.youtube.com/watch?v=_fN9Hy3aAYE
+      url: https://www.youtube.com/watch?v=4kxfvKxwszQ
       local: false
     - label: BibTeX
       icon: fa-quote-right
