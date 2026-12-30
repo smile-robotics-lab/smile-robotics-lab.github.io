@@ -3,6 +3,10 @@ areas:
 - id: physical
   title: Human-Driven Physical Robot Design
   videos:
+  - paper: song2026woodpecker
+    title: Woodpecker-Inspired Pneumatic Muscle
+    poster: https://i.ytimg.com/vi/_fN9Hy3aAYE/maxresdefault.jpg
+    caption: Pneumatic muscles bend a robotic leg and roll a tensegrity robot.
   - paper: zhaosci
     title: Tensegrity-Blocks
     poster: /assets/img/research/videos/tensegrity-blocks.jpg
@@ -226,6 +230,10 @@ papers:
     url: https://doi.org/10.1016/j.cej.2026.183207
     meta: Chemical Engineering Journal, 2026
     resources:
+    - label: Video
+      icon: fa-play-circle-o
+      url: https://www.youtube.com/watch?v=_fN9Hy3aAYE
+      local: false
     - label: BibTeX
       icon: fa-quote-right
       url: "/assets/documents/bib/song2026woodpecker.bib"
